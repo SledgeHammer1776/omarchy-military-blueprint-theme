@@ -1,0 +1,46 @@
+mode = "dark"
+
+accent = "#5FBF5F"
+cursor = "#7FD07F"
+selection = "#1B3A1B"
+muted = "#2F6B2F"
+
+background = "#060C06"
+dark_background = "#040804"
+darker_background = "#020502"
+lighter_background = "#0E1A0E"
+
+foreground = "#5FBF5F"
+dark_foreground = "#3E8E3E"
+light_foreground = "#7FD07F"
+bright_foreground = "#A5DFA5"
+
+red = "#B5503C"
+orange = "#C08A3E"
+yellow = "#B0A650"
+green = "#5FBF5F"
+cyan = "#4FAF92"
+blue = "#4A8A8C"
+magenta = "#8A7A98"
+brown = "#6A5E34"
+
+bright_red = "#D0705A"
+bright_yellow = "#CFC474"
+bright_green = "#85D885"
+bright_cyan = "#78C8AE"
+bright_blue = "#6AA8AA"
+bright_magenta = "#A89AB4"
+
+bg = "#060C06"
+dark_bg = "#040804"
+darker_bg = "#020502"
+lighter_bg = "#0E1A0E"
+fg = "#5FBF5F"
+dark_fg = "#3E8E3E"
+light_fg = "#7FD07F"
+bright_fg = "#A5DFA5"
+
+# Omarchy app-icon roles: monochrome green (Papercraft + Arcade sets follow these)
+icon_main = "#5FBF5F"
+icon_main_end = "#3F8F3F"
+icon_mark = "#8FD88F"
